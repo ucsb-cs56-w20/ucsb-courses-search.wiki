@@ -1,11 +1,18 @@
 ucsb-courses-search features a generalized API able to download most search results as a CSV.
 
 To use the API, have this as the base: 
-# http://localhost:8080/CSVDownload?:
+# http://localhost:8080/CSVDownload?
+
+### Example input:
+http://localhost:8080/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L <br />
+
+### Expected output: CMPSC-L-20202.csv
+
+[![csvimg.png](https://i.postimg.cc/5tTpB6Cf/csvimg.png)](https://postimg.cc/Jy3bm7xF)
 
 ## The CSV download must always include a quarter parameter, so make sure to add “quarter=____” to the end of the link.
 
-## To separate parameters, put a “&” between the parameters (e.g. subjectCode=CMPSC&quarter=20202)
+### To separate parameters, put a “&” between the parameters (e.g. subjectCode=CMPSC&quarter=20202)
 
 
 Include the desired parameters: <br />
@@ -43,13 +50,4 @@ Include the desired parameters: <br />
         * A2
         * B
         * C
-
-
-Example input:
-http://localhost:8080/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L <br />
-
-Expected output: CMPSC-L-20202.csv
-
-[![csvimg.png](https://i.postimg.cc/5tTpB6Cf/csvimg.png)](https://postimg.cc/Jy3bm7xF)
-
 
