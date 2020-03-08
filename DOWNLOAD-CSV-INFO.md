@@ -44,5 +44,6 @@ Example input:
 http://localhost:8080/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L <br />
 Expected output: CMPSC-L-20202.csv
 
+[![csvimg.png](https://i.postimg.cc/5tTpB6Cf/csvimg.png)](https://postimg.cc/Jy3bm7xF)
 
 
