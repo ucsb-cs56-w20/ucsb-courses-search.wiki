@@ -10,7 +10,7 @@ http://localhost:8080/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L 
 
 [![csvimg.png](https://i.postimg.cc/5tTpB6Cf/csvimg.png)](https://postimg.cc/Jy3bm7xF)
 
-## The CSV download must always include a quarter parameter, so make sure to add “quarter=____” to the end of the link. (unless a multiquarter search is being done, in which case "beginQ=___&endQ=____" is used in stead).
+## The CSV download must always include a quarter parameter, so make sure to add “quarter=____” to the end of the link (unless a multiquarter search is being done, in which case "beginQ=___&endQ=____" is used instead).
 
 ### To separate parameters, put a “&” between the parameters (e.g. subjectCode=CMPSC&quarter=20202)
 
