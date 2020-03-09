@@ -39,7 +39,7 @@ http://localhost:8080/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L 
 | "20202"   | "CMPSC    48  " | "COMP SCI PROJECT"   | "Section" | "CONRAD P T"        | ""                  | "M      " | "13:00"     | "13:50"   |
 
 
-## The CSV download must always include a quarter parameter, so make sure to add “quarter=____” to the end of the link (unless a multiquarter search is being done, in which case "beginQ=____&endQ=____" is used instead).
+## The CSV download must always include a quarter parameter, so make sure to add “quarter =____” to the end of the link (unless a multiquarter search is being done, in which case "beginQ = ____ &endQ =____" is used instead).
 
 ### To separate parameters, put a “&” between the parameters (e.g. subjectCode=CMPSC&quarter=20202)
 
@@ -63,7 +63,7 @@ Include the desired parameters: <br />
       * Basic/Specific Search:
          * “instructor=_____”
       * Multiquarter Search: (**this functionality is not as well tested**)
-         * “instructor=____&beginQ=___&endQ=___”
+         * “instructor=____ &beginQ =___ &endQ =___”
    * Course Id:
       * JSON look up on the page doesn’t work at the moment and neither does the CSV download
    * College:
