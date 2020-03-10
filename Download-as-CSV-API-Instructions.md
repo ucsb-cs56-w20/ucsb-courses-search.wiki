@@ -4,24 +4,6 @@ Each of the downloaded CSVs should mirror the results of what it would be throug
 The API is available for use without the need of Google Login using a parameterized static URL.
 
 
-### Example input: 
-**https://ucsb-courses-search.herokuapp.com/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L**  
-![](https://i.imgur.com/W0K1NVK.png)
-Once pressing enter on the URL, a direct download should start (tested to work on Chrome, Firefox, and Microsoft Edge).
-
-
-The CSV file to be downloaded will be titled with the parameters used.
-The three parameters being used in this case are:
-   * subjectArea=CMPSC → **Computer Science**
-   * quarter=20202 → **Spring 2020**
-   * courseLevel=L → **Undergrad- Lower Division**  
-
-So the file will be named CMPSC-L-20202.csv
-![](https://i.imgur.com/Pndrqfx.png)
-
-### Expected output: CMPSC-L-20202.csv
-![](https://i.imgur.com/BTkycX2.png)
-
 ***
 # Instructions:
 * The CSVDownload is CASE SENSITIVE, so you must use "?CSVDownload" and not "?csvdownload", as well as the proper casing for each parameter being used such as "subjectArea=" and not "subjectarea="
@@ -101,4 +83,23 @@ So the file will be named CMPSC-L-20202.csv
 * Start time GE Search
 * Multiple Area Search By GE
 
+***
 
+
+### Example input: 
+**https://ucsb-courses-search.herokuapp.com/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L**  
+![](https://i.imgur.com/W0K1NVK.png)
+Once pressing enter on the URL, a direct download should start (tested to work on Chrome, Firefox, and Microsoft Edge).
+
+
+The CSV file to be downloaded will be titled with the parameters used.
+The three parameters being used in this case are:
+   * subjectArea=CMPSC → **Computer Science**
+   * quarter=20202 → **Spring 2020**
+   * courseLevel=L → **Undergrad- Lower Division**  
+
+So the file will be named CMPSC-L-20202.csv
+![](https://i.imgur.com/Pndrqfx.png)
+
+### Expected output: CMPSC-L-20202.csv
+![](https://i.imgur.com/BTkycX2.png)
