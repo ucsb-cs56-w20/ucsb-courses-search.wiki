@@ -9,8 +9,8 @@ The API is available for use without the need of Google Login using a parameteri
 # Instructions:
 * The CSVDownload is CASE SENSITIVE, so you must use "?CSVDownload" and not "?csvdownload", as well as the proper casing for each parameter being used such as "subjectArea=" and not "subjectarea="
 ![](https://i.imgur.com/pvjiXDq.png)
-* The CSV download must always include a quarter parameter, so make sure to add “quarter =____” to the end of the link.
-* To separate parameters, put a “&” between the parameters (e.g. subjectCode=CMPSC&quarter=20202)
+* The CSV download must always include a quarter parameter, so make sure to add “quarter =____” to the end of the link unless using [multiquarter search](https://github.com/ucsb-cs56-w20/ucsb-courses-search/wiki/Download-as-CSV-API-Instructions/_edit#multiquarter-search).
+* Separate parameters using a “&” between the parameters (e.g. subjectCode=CMPSC&quarter=20202)
 
 ## List of working parameters:  
 ###   Quarter:
@@ -29,7 +29,6 @@ The API is available for use without the need of Google Login using a parameteri
       * Ex:
          * &beginQ=20201&endQ=20202 - Winter 2020 to Spring 2020 is valid
          * &beginQ=20201&endQ=20172 - Winter 2020 to Spring 2017 is INVALID
-
 
 ###   Subject Area/Department:
       * “subjectArea=_____”
@@ -86,12 +85,10 @@ The API is available for use without the need of Google Login using a parameteri
 
 ***
 
-
 ### Example input: 
 **https://ucsb-courses-search.herokuapp.com/CSVDownload?subjectArea=CMPSC&quarter=20202&courseLevel=L**  
 ![](https://i.imgur.com/W0K1NVK.png)
 Once pressing enter on the URL, a direct download should start (tested to work on Chrome, Firefox, and Microsoft Edge).
-
 
 The CSV file to be downloaded will be titled with the parameters used.
 The three parameters being used in this case are:
