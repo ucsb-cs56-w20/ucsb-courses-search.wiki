@@ -1,6 +1,7 @@
 # How to use the Download as CSV API
 ucsb-courses-search features a generalized API that can download most search results as a CSV.
-Each of the downloaded CSVs should mirror the results of what it would be through using the download button, and show what is shown on the search results page.
+Each of the downloaded CSVs should mirror the results of what it would be through using the download button, and show what is shown on the search results page.  
+
 The API is available for use without the need of Google Login using a parameterized static URL.
 
 
