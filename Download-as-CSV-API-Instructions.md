@@ -41,7 +41,8 @@ So the file will be named CMPSC-L-20202.csv
 
 ###   Multiquarter Search:
       * “&beginQ=_____&endQ=_____”
-      * beginQ and endQ follow the same quarter format as the above, but be sure to make beginQ earlier than endQ
+      * beginQ and endQ follow the same quarter format as the above, but be sure to
+        make beginQ earlier than endQ
       * Ex:
          * &beginQ=20201&endQ=20202 - Winter 2020 to Spring 2020 is valid
          * &beginQ=20201&endQ=20172 - Winter 2020 to Spring 2017 is INVALID
@@ -68,8 +69,8 @@ So the file will be named CMPSC-L-20202.csv
 
 ###   Course Number:
       * “course=_____”
-      * Using Course Number for search, try to be as specific as possible in matching what it would be 
-        like if it were to be on GOLD
+      * Using Course Number for search, try to be as specific as possible in matching what 
+        it would be like if it were to be on GOLD
       * Ex:
          * CMPSC 56 - Computer Science 56
          * WRIT 2 - Writing 2
