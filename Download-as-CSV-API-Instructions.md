@@ -106,7 +106,7 @@ So the file will be named CMPSC-L-20202.csv
 ### Example input: 
 Want to see every class Prof. Conrad has taught from Spring 2017 to Spring 2020?
 Parameters:
-   * **Conrad ** → subjectArea=CMPSC
+   * **Conrad** → subjectArea=CMPSC
    * **Spring 2017 to Spring 2020** → beginQ=20172&endQ=20202
 
 URL: https://ucsb-courses-search.herokuapp.com/CSVDownload?instructor=Conrad&beginQ=20172&endQ=20202
